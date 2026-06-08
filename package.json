@@ -1,0 +1,31 @@
+{
+  "name": "Books",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "server": {
+      "index": true
+    },
+    "features": {
+      "assert_integrity": "db"
+    },
+    "requires": {
+      "db":"hana",
+      "auth": "xsuaa",
+      "connectivity": true,
+      "destinations": true
+    }
+  }
+}
