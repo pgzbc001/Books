@@ -18,6 +18,10 @@
     "server": {
       "index": true
     },
+    "odata":{
+      "formats": ["json", "atom"],
+      "jsonBatch": true
+    },
     "features": {
       "assert_integrity": "db"
     },
