@@ -1,8 +1,10 @@
-POST  http://localhost:4004/odata/v4/catalog/Books HTTP/1.1
-Content-Type: application/json
+# POST  http://localhost:4004/odata/v4/catalog/Books HTTP/1.1
+# Content-Type: application/json
 
-{
-            "ID": null,
-            "author": null,
-            "title": "fuck"
-}
+# {
+#             "ID": null,
+#             "author": null,
+#             "title": "fuck"
+# }
+
+# GET http://localhost:4004/odata/v4/catalog/Books HTTP/1.1
