@@ -2,9 +2,10 @@ namespace BookService;
 
 entity Books {
   key ID : Integer;
-  Title : String;
+  Title  : String;
   Author : String;
-  Stock : Integer;
+  Stock  : Integer;
+  Price  : array of String(50);
 }
 
 entity Remarks {
